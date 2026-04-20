@@ -1,0 +1,111 @@
+@media (max-width:1020px) {
+    .section-1 .title h1{font-size: 48px !important;}
+        .section-2 .title h2{font-size: 36px !important;}
+    .section-3 .title h2{font-size: 36px !important;}
+    .section-4 .title h2{font-size: 36px !important;}
+    .section-5 .title h2{font-size: 36px !important;}
+    .section-6 .title h2{font-size: 36px !important;}
+
+
+}
+@media (max-width:768px) {
+    .section-1 .title h1{font-size: 48px !important;}
+        .section-2 .title h2{font-size: 30px !important;}
+    .section-3 .title h2{font-size: 30px !important;}
+    .section-4 .title h2{font-size: 30px !important;}
+    .section-5 .title h2{font-size: 30px !important;}
+    .section-6 .title h2{font-size: 30px !important;}
+.carousel-inner figure{display: flex;flex-direction: column !important;align-items: center;justify-content: center;text-align: center;row-gap: 10px; }
+}
+@media (max-width:1020px) {
+   nav .nav-item a:hover {background-color: #F5F3FF;
+width: 100%;
+}
+
+ nav .one a:hover::before {
+display: none !important;
+color: transparent !important;
+}
+
+nav .one a::before {
+  display: none !important;
+  
+  
+}
+ nav .two a:hover::before {
+display: none !important;
+color: transparent !important;
+}
+
+nav .two a::before {
+  display: none !important;
+  
+  
+}
+ nav .three a:hover::before {
+display: none !important;
+color: transparent !important;
+}
+
+nav .three a::before {
+  display: none !important;
+  
+  
+}
+ nav .four a:hover::before {
+display: none !important;
+color: transparent !important;
+}
+
+nav .four a::before {
+  display: none !important;
+  
+  
+}
+ nav .five a:hover::before {
+display: none !important;
+color: transparent !important;
+}
+
+nav .five a::before {
+  display: none !important;
+  
+  
+}
+.dropdown .nav-link::before {
+  display: none !important;
+  
+}
+
+.dropdown .nav-link:hover::before {
+  display: none !important;
+}
+}
+@media (max-width:768px) {
+    .carousel-control-next{display: none !important;}
+    .carousel-control-prev{display: none !important;}
+    footer{text-align: center;}
+    footer .mass-footer{justify-content: center;}
+}
+@media (min-width: 40rem) {
+    .container {
+        max-width: 40rem !important;
+    }
+}
+@media (min-width: 48rem) {
+    .container {
+        max-width: 48rem !important;
+    }
+    
+}
+
+@media (min-width: 62rem) {
+    .container {
+        max-width: 62rem !important;
+    }
+}
+@media (min-width: 80rem) {
+    .container {
+        max-width: 80rem !important;
+    }
+}
